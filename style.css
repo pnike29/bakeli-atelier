@@ -1,0 +1,158 @@
+body{
+    font-family: arial;
+}
+p{
+    color: white;
+}
+.card{
+    width: 1100px;
+    background-color: #ccc;
+    border-radius: 10px;
+    margin-left: 110px;
+    height: 50px;
+}
+.card p{
+    color: white;
+    font-size: 20px;
+    margin-left: 60px;
+    position: absolute;
+    top: -1px;
+}
+.button{
+    float: right;
+    margin-right: 130px;
+    margin-top: -50px;
+    
+   
+}
+.button button{
+     border-radius: 10px;
+     padding: px;
+     
+}
+h1{
+    margin-top: 70px;
+    margin-left: 110px;
+}
+.card2{
+    display:flex ;
+    gap: 10px;
+    margin-left: 100px;
+    margin-right: 10px;
+    flex-wrap: wrap;
+
+}
+.card3{
+    
+    background-color: #3b3737;
+    width: 360px;
+    
+    padding-bottom: 10px;
+    border-radius: 10px;
+}
+.card3 p{
+    margin-left: 70px;
+}
+.card3 button{
+    margin-left: 20px;
+    border-radius: 10px;
+    color: white;
+    background-color: #3b3737;
+    
+
+}
+.b-1{
+    position: absolute;
+    left: 430px;
+    font-size: 20px;
+    color: orange;
+}
+.b-2{
+    position: absolute;
+    background-color: aqua;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    left: 130px;
+}
+.b-3{
+    position: absolute;
+    background-color: rgb(255, 230, 0);
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    left: 500px;
+}
+.p-1{
+    position: absolute;
+    left: -40px;
+    color: orangered;
+    font-size: 30px;
+}
+.p-2{
+    position: absolute;
+    left: 990px;
+    color: rgb(15, 14, 14);
+    font-size: 30px;
+    background-color: #f1f1f1;
+    padding: 5px;
+    top: -10px;
+    border-radius: 10px;
+}
+.c-1{
+    position: absolute;
+    left: 800px;
+    font-size: 20px;
+    color: orange;
+}
+.a-1{
+    position: absolute;
+    left: 1170px;
+    font-size: 20px;
+    color: orange;
+}
+
+.b-4{
+    position: absolute;
+    background-color: rgb(0, 255, 76);
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    left: 865px;
+}
+/* ===== RESPONSIVE ===== */
+
+/* TABLETTE */
+@media screen and (max-width: 768px) {
+    h1 {
+        font-size: 24px;
+        text-align: center;
+    }
+    .card {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+    }
+    .button {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .card3 {
+        flex: 1 1 45%;
+    }
+}
+
+/* MOBILE */
+@media screen and (max-width: 480px) {
+    h1 {
+        font-size: 20px;
+        text-align: center;
+    }
+    .card3 {
+        flex: 1 1 100%;
+    }
+    .button {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
