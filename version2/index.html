@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulaire</title>
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Formulaire d'enregistrement</h2>
+
+    <form>
+
+        
+        <div class="row">
+            <div class="col">
+                <label>Prénom</label>
+                <input type="text" placeholder="Votre prénom" required>
+            </div>
+
+            <div class="col">
+                <label>Nom</label>
+                <input type="text" placeholder="Votre nom" required>
+            </div>
+        </div>
+
+        <label>Email</label>
+        <input type="email" placeholder="exemple@mail.com" required>
+
+        <label>Type</label>
+        <div class="radio-group">
+            <label class="radio-option">
+                <input type="radio" name="type" value="oui"> Oui
+            </label>
+            <label class="radio-option">
+                <input type="radio" name="type" value="non"> Non
+            </label>
+        </div>
+
+        <label>Message</label>
+        <textarea placeholder="Votre message..."></textarea>
+
+        
+        <div class="conditions">
+            <input type="checkbox" required>
+            <span>J'accepte les conditions d'utilisation</span>
+        </div>
+
+        <button type="submit">Envoyer</button>
+
+    </form>
+</div>
+
+</body>
+</html>

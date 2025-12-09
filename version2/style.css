@@ -1,0 +1,105 @@
+body{
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+    }
+
+    .form-container{
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        width: 420px;
+        box-shadow: 0 4px 18px rgba(0,0,0,0.1);
+    }
+
+    h2{
+        text-align: center;
+        color: #333;
+        margin-bottom: 15px;
+    }
+
+    label{
+        font-weight: bold;
+        font-size: 14px;
+        display: block;
+        margin: 8px 0 5px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea{
+        width: 100%;
+        padding: 10px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        margin-bottom: 12px;
+        box-sizing: border-box;
+    }
+
+    textarea{
+        height: 100px;
+        resize: vertical;
+    }
+
+    
+    .row{
+        display: flex;
+        gap: 10px;
+    }
+
+    .col{
+        flex: 1;
+    }
+
+  
+    .radio-group{
+        display: flex;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        overflow: hidden;
+        margin-bottom: 12px;
+    }
+
+    .radio-option{
+        width: 50%;
+        padding: 10px;
+        text-align: center;
+        cursor: pointer;
+        border-right: 1px solid #ccc;
+    }
+
+    .radio-option:last-child{
+        border-right: none;
+    }
+
+    .radio-option input{
+        margin-right: 6px;
+    }
+
+    .conditions{
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin: 12px 0;
+        font-size: 14px;
+    }
+
+    button{
+        width: 100%;
+        padding: 12px;
+        background: #007BFF;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 15px;
+        margin-top: 8px;
+    }
+
+    button:hover{
+        background: #0056d6;
+    }
